@@ -4,267 +4,250 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Medha's Personal Portfolio</title>
+    <title>Medha's Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
 </head>
 <body>
 
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
 
-    <!-- Header Section -->
+    <!-- Back to Top Button -->
+    <a href="#home" id="back-to-top" aria-label="Back to top">
+        <i class='bx bx-up-arrow-alt'></i>
+    </a>
+
+    <!-- Header -->
     <header class="header">
-        <a href="#" class="logo">Medha's Personal Portfolio</a>
-
-        <nav class="navbar">
-            <a href="#home">Home</a>
+        <a href="#home" class="logo">Medha<span>.</span></a>
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="active">Home</a>
             <a href="#about">About</a>
             <a href="#experience">Experience</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
         </nav>
+        <div class="header-actions">
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+                <i class='bx bx-moon'></i>
+            </button>
+            <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+                <i class='bx bx-menu'></i>
+            </button>
+        </div>
     </header>
 
     <!-- Home Section -->
     <section class="home" id="home">
-        <!-- Text Content -->
-        <div class="home-content" >
+        <canvas id="particle-canvas"></canvas>
+        <div class="home-content">
+            <h3 class="greeting">Hello, I'm</h3>
             <h1>Medha Vaid</h1>
-            <h3 class="animated-subtitle">B.Tech CSE AIML student </h3>
-
-            <p>
-                A Final year student currently studying at UPES,majoring 
-                in B.Tech CSE with AI/ML specialization.I am committed to achieving
-                goals with diligence, integrity, and honesty.My ultimate goal is to 
-                become a successful software developer, and I am always curious to 
-                learn new things.I aim to continuously expand my knowledge horizon 
-                with resilience throughout.
-            </p>
-        <div class="home-sci">
-            <a href="https://www.linkedin.com/in/medha-vaid-6a0ba4252"><i class='bx bxl-linkedin'></i></a>
-            <a href="https://github.com/medhavaid12"><i class='bx bxl-github'></i></a>
+            <h3 class="animated-subtitle"></h3>
+            <p>A Final year student currently studying at UPES, majoring in B.Tech CSE with AI/ML specialization. I am committed to achieving goals with diligence, integrity, and honesty. My ultimate goal is to become a successful software developer, and I am always curious to learn new things.</p>
+            <div class="home-actions">
+                <a href="#contact" class="btn btn-primary">Hire Me</a>
+                <a href="#projects" class="btn btn-secondary">View Work</a>
+                <a href="images/HackonwithAmazon.pdf" download class="btn btn-outline"><i class='bx bx-download'></i> Resume</a>
+            </div>
+            <div class="home-sci">
+                <a href="https://www.linkedin.com/in/medha-vaid-6a0ba4252" target="_blank" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/medhavaid12" target="_blank" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                <a href="mailto:vaid.medha193@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a>
+            </div>
         </div>
-        </div>
-
-        <!-- Circular Image -->
         <div class="home-image">
-        <a href="#"></a>
-        <a href="#"></a>
+            <img src="images/Medha.png" alt="Medha Vaid">
         </div>
     </section>
 
-      <section class="about" id="about">
-        <div class="about-img">
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-img reveal-left">
             <img src="images/Medha1.png" alt="Profile Picture">
         </div>
-        <div class="about-text-wrapper">
-        <div class="about-text">
-            <h2>About<span>ME</span></h2>
-            <h4>Full Stack Developer!!</h4>
-            <p>I am skilled web designer with over 1 year experience
-               in captivating web designs and implementing the websites
-               up-to-date with current design trends and leveraging my 
-               Skills on user-friendly websites.By putting myself in the 
-               shoes of end users, I strive to create intuitive and seamless 
-               browsing experience.Moreover, I am looking forward to build and 
-               learn many such new things always.
-            </p>
-        </div>
-    </div>
-      </section>
-
-      <section> 
-        <div class="experience" id="experience">
-             <div class="container">
-                <h1 class="sub-title">My <span>Experience</span></h1>
-                <div class="experience-list">
-                    <div>
-                        <i class='bx bxl-amazon' style='color: rgb(50, 231, 119)'></i>
-                        <h2>HackaOn With Amazon finalist</h2>
-                        <p>I participated in HackOn with Amazon which tested my 
-                           problem solving skills and was a platform for great 
-                           learning and exposure.
-                        </p>
-                        <a href="images/HackonwithAmazon.pdf" class="read">Learn More</a>
-                    </div>
-                    <div>
-                        <i class='bx bx-smile' style='color:rgb(50, 231, 119)'></i>
-                        <h2>UPES-CSI Hackathon Qualifier</h2>
-                        <p>I participated in a Hackathon which was organised by UPES-CSI
-                           which made my learnings more efficient.I qualified it till the 
-                           second round of evaluation which was definitely a source to learn.
-                        </p>
-                        <a href="images/CSI.pdf" class="read">Learn More</a>
-                    </div>
-                    <div>
-                        <i class='bx bx-buildings' style='color: rgb(50, 231, 119)'></i>
-                        <h2>Core technical Member at UPES-ACM</h2>
-                        <p>I was selected as a core technical member at UPES-ACM 
-                           student chapter and made myself a great team-worker.I 
-                           gained knowledge and worked the best for advancements 
-                           in the chapter.
-                        </p>
-                        <a href="images/ACM.pdf" class="read">Learn More</a>
-                    </div>
+        <div class="about-text-wrapper reveal-right">
+            <div class="about-text">
+                <h2>About <span>Me</span></h2>
+                <h4>Full Stack Developer!</h4>
+                <p>I am skilled web designer with over 1 year experience in captivating web designs and implementing the websites up-to-date with current design trends and leveraging my skills on user-friendly websites. By putting myself in the shoes of end users, I strive to create intuitive and seamless browsing experience.</p>
+                <div class="about-stats">
+                    <div class="stat"><span class="stat-number">0-1</span><span class="stat-label">Years Experience</span></div>
+                    <div class="stat"><span class="stat-number">5+</span><span class="stat-label">Projects</span></div>
+                    <div class="stat"><span class="stat-number">3+</span><span class="stat-label">Hackathons</span></div>
                 </div>
-
-             </div>
             </div>
-        </section>
-
-        <section class="skills" id="skills">
-        <h1 class="sub-title">My<span>Skills</span></h1>
-        
-            <div class="skills">
-                <div class="skills-container">
-              
-                  <div class="technical-skills">
-                    <h2>Technical Skills</h2>
-              
-                    <div class="bar"><i style='color: rgb(212, 119, 217)' class='bx bxl-html5' style="font-size: 70px" ></i>
-                      <div class="skill">
-                        <span class="skill-name">HTML</span>
-                      </div>
-                      <div class="skill-bar">
-                        <div class="skill-bar-fill" data-percent="90%" style="width: 90%;"></div>
-                      </div>
-                    </div>
-
-                    <div class="bar"><i style='color: rgb(212, 119, 217)' class='bx bxl-css3' style="font-size: 70px" ></i>
-                        <div class="skill">
-                          <span class="skill-name">CSS</span>
-                        </div>
-                        <div class="skill-bar">
-                          <div class="skill-bar-fill" data-percent="80%" style="width: 75%;"></div>
-                        </div>
-                      </div>
-                       
-
-                      
-                      <div class="bar"><i style='color: rgb(212, 119, 217)' class='bx bxl-javascript'  style="font-size: 70px"></i>
-                        <div class="skill">
-                          <span class="skill-name">JavaScript</span>
-                        </div>
-                        <div class="skill-bar">
-                          <div class="skill-bar-fill" data-percent="75%" style="width: 60%;"></div>
-                        </div>
-                      </div>
-
-                      <div class="bar"><i style='color: rgb(212, 119, 217)' class='bx bxl-python' style="font-size: 50px"></i>
-                        <div class="skill">
-                          <span class="skill-name">Python</span>
-                        </div>
-                        <div class="skill-bar">
-                          <div class="skill-bar-fill" data-percent="75%" style="width: 60%;"></div>
-                        </div>
-                      </div>
-
-                      <div class="bar"><i style='color: rgb(212, 119, 217)', class='bx bxl-react' style="font-size: 50px" ></i>
-                        <div class="skill">
-                          <span class="skill-name">React</span>
-                        </div>
-                        <div class="skill-bar">
-                          <div class="skill-bar-fill" data-percent="80%" style="width: 75%;"></div>
-                        </div>
-                      </div>
-              
-                    <!-- Repeat bar blocks for CSS, JS, Python, React -->
-              
-                  </div>
-              
-                  <div class="professional-skills">
-                    <h2 style="margin-top: 30px;">Professional Skills</h2>
-                    <div class="radial-bar-container">
-                      <div class="radial-skill">
-                        <div class="radial-bar" style="--rotate: 324deg;"><span>90%</span></div>
-                        <div class="radial-label">Creativity</div>
-                      </div>
-                      <div class="radial-skill">
-                        <div class="radial-bar" style="--rotate: 324deg;"><span>90%</span></div>
-                        <div class="radial-label">Communication</div>
-                      </div>
-                      <div class="radial-skill">
-                        <div class="radial-bar" style="--rotate: 288deg;"><span>80%</span></div>
-                        <div class="radial-label">Team-work</div>
-                      </div>
-                      <div class="radial-skill">
-                        <div class="radial-bar" style="--rotate: 270deg;"><span>75%</span></div>
-                        <div class="radial-label">Resillience</div>
-                      </div>
-                      <div class="radial-skill">
-                        <div class="radial-bar" style="--rotate: 288deg;"><span>80%</span></div>
-                        <div class="radial-label">Problem-solving</div>
-                      </div>
-                    </div>
-                    
-              </div>
-              
-        </section>
-
-
-        <section id="projects">
-          <div class="main-text">
-            <h2>Latest <span>Projects</span></h2>
-        
-            <div class="portfolio-content">
-              <div class="row">
-                <img src="images/Mern.png" alt="MERN Stack Project" />
-                <div class="layer">
-                  <h5>MERN Stack Project</h5>
-                  <p>
-                    This project is my Minor 1 project wherein I have made an ATM machine model 
-                    which mimics the features of a traditional ATM. It also includes an integrated 
-                    currency converter. Technologies used: Node.js, MongoDB, Express.js, and React.js.
-                  </p>
-                  <a href="https://github.com/medhavaid12/ATM-Minor1" target="_blank">
-                    <i class='bx bxl-github' style='font-size: 24px; color: #360964;'></i> View on GitHub
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-
-          <div class="row">
-        <img src="images/mask.png" alt="Another Project" />
-        <div class="layer">
-          <h5>Face Mask Detection App</h5>
-          <p>
-            This project is a Face Mask Detection App that uses computer vision to detect whether a person 
-            is wearing a mask or not.It utilizes OpenCV and TensorFlow for image processing and machine learning.
-            It also opens a webcam feed to detect masks in real-time.
-          </p>
-          <a href="https://github.com/medhavaid12/IBMproject" target="_blank">
-            <i class='bx bxl-github' style='font-size: 24px; color: #360964;'></i> View on GitHub
-          </a>
         </div>
-      </div>
-    </div>
-  </div>
-        </section>
+    </section>
 
-
-        <section id="contact">
-          <div class="contact-content">
-            <h2>Contact <span>Information</span></h2>
-            <p>If you'd like to reach out, feel free to contact me!</p>
-            <div class="contact-details">
-              <p><strong>Email:</strong> vaid.medha193@gmail.com</p>
-              <p><strong>Location:</strong> New Delhi, India</p>
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <h1 class="sub-title reveal-up">My <span>Experience</span></h1>
+            <div class="experience-list">
+                <div class="reveal-up">
+                    <i class='bx bxl-amazon'></i>
+                    <h2>HackOn With Amazon Finalist</h2>
+                    <p>I participated in HackOn with Amazon which tested my problem solving skills and was a platform for great learning and exposure.</p>
+                    <a href="images/HackonwithAmazon.pdf" target="_blank" class="read">View Certificate</a>
+                </div>
+                <div class="reveal-up">
+                    <i class='bx bx-code-alt'></i>
+                    <h2>UPES-CSI Hackathon Qualifier</h2>
+                    <p>I participated in a Hackathon organised by UPES-CSI which made my learnings more efficient. I qualified till the second round of evaluation.</p>
+                    <a href="images/CSI.pdf" target="_blank" class="read">View Certificate</a>
+                </div>
+                <div class="reveal-up">
+                    <i class='bx bx-buildings'></i>
+                    <h2>Flipkart GRiD 7.0 semi-finalist</h2>
+                    <p>Certified as a  semi finalist in Flipkart GRiD 7.0 with my great performance in tackling coding questions accorss a national level. Solving problems of various real-world coding problems. Improvised my coding abilities in DSA.</p>
+                    <a href="images/flipkart.pdf" target="_blank" class="read">View Certificate</a>
+                </div>
             </div>
-          </div>
-        </section>
-        
-        
+        </div>
+    </section>
 
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <h1 class="sub-title reveal-up">My <span>Skills</span></h1>
+        <div class="skills-container">
+            <!-- Technical Skills -->
+            <div class="skills-col technical-skills reveal-up">
+                <h2>Technical Skills</h2>
+                <div class="skill-item">
+                    <div class="skill-info"><i class='bx bxl-html5'></i><span>HTML</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><i class='bx bxl-css3'></i><span>CSS</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><i class='bx bxl-javascript'></i><span>JavaScript</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="75%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><i class='bx bxl-react'></i><span>React</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><i class='bx bxl-Node.js'></i><span>Node.js</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+                </div>
+            </div>
+            <!-- Professional Skills -->
+            <div class="skills-col professional-skills reveal-up">
+                <h2>Professional Skills</h2>
+                <div class="radial-container">
+                    <div class="radial-item" data-percent="90"><span>90%</span><label>Creativity</label></div>
+                    <div class="radial-item" data-percent="85"><span>85%</span><label>Communication</label></div>
+                    <div class="radial-item" data-percent="80"><span>80%</span><label>Teamwork</label></div>
+                    <div class="radial-item" data-percent="95"><span>95%</span><label>Resilience</label></div>
+                    <div class="radial-item" data-percent="88"><span>88%</span><label>Problem Solving</label></div>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <h1 class="sub-title reveal-up">Latest <span>Projects</span></h1>
+        <div class="filter-buttons reveal-up">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="ai">Full-Stack</button>
+        </div>
+        <div class="projects-container">
+            <article class="project-card reveal-up" data-category="web">
+                <div class="project-img">
+                    <img src="images/Mern.png" alt="MERN Stack Project">
+                </div>
+                <div class="project-info">
+                    <h3>ATM Simulator</h3>
+                    <p>A MERN stack ATM machine model mimicking traditional ATM features with integrated currency converter.</p>
+                    <div class="project-tags">
+                        <span>Node.js</span><span>MongoDB</span><span>Express</span><span>React</span>
+                    </div>
+                    <a href="https://github.com/medhavaid12/ATM-Minor1" target="_blank" class="project-link"><i class='bx bxl-github'></i> View Code</a>
+                </div>
+            </article>
+            <article class="project-card reveal-up" data-category="ai">
+                <div class="project-img">
+                    <img src="images/notes_app.jpg" alt="Notes Managing System">
+                </div>
+                <div class="project-info">
+                    <h3>Notemake-A notes managing platform</h3>
+                    <p>Notes making app with integration of firebase auth and nodemailer. Ensuring stimulated CRUD operations in notes.</p>
+                    <div class="project-tags">
+                        <span>React</span><span>Node.js</span><span>JavaScript</span><span>Firebase</span><span>MongoDB</span>
+                    </div>
+                    <a href="https://github.com/medhavaid12/notemake" target="_blank" class="project-link"><i class='bx bxl-github'></i> View Code</a>
+                </div>
+            </article>
+        </div>
+    </section>
 
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h1 class="sub-title reveal-up">Contact <span>Me</span></h1>
+        <div class="contact-container">
+            <div class="contact-info reveal-left">
+                <h3>Let's Talk</h3>
+                <p>Have a project in mind or want to collaborate? Feel free to reach out!</p>
+                <div class="contact-item">
+                    <i class='bx bx-envelope'></i>
+                    <div><h4>Email</h4><p>vaid.medha193@gmail.com</p></div>
+                </div>
+                <div class="contact-item">
+                    <i class='bx bx-map'></i>
+                    <div><h4>Location</h4><p>New Delhi, India</p></div>
+                </div>
+                <div class="contact-social">
+                    <a href="https://www.linkedin.com/in/medha-vaid-6a0ba4252" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://github.com/medhavaid12" target="_blank"><i class='bx bxl-github'></i></a>
+                    <a href="mailto:vaid.medha193@gmail.com"><i class='bx bx-envelope'></i></a>
+                </div>
+            </div>
+            <form class="contact-form reveal-right" id="contact-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Enter your message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+            </form>
+        </div>
+    </section>
 
-
-
-
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">Medha<span>.</span></div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/in/medha-vaid-6a0ba4252" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/medhavaid12" target="_blank"><i class='bx bxl-github'></i></a>
+            </div>
+            <p class="copyright">&copy; 2025 Medha Vaid. All Rights Reserved.</p>
+        </div>
+    </footer>
 
     <script src="main.js"></script>
 </body>
 </html>
+
